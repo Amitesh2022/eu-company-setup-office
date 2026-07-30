@@ -1,0 +1,1 @@
+<template><section class="panel insight"><span class="eyebrow">Why it matters</span><h2>Set up one company for work across Europe</h2><p>Founders and support teams can review registration tasks, resolve missing information and follow each company setup to approval.</p></section></template>
